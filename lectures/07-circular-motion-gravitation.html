@@ -45,7 +45,7 @@
         <input type="text" placeholder="Search lectures...">
         <div class="search-results"></div>
       </div>
-      <button class="nav-toggle"><span></span><span></span><span></span></button>
+      <button type="button" class="nav-toggle"><span></span><span></span><span></span></button>
     </div>
   </nav>
 
@@ -514,7 +514,7 @@
         <ul>
           <li>Elevator at rest or constant velocity (a = 0): N = mg. You feel your normal weight.</li>
           <li>Elevator accelerating upward (a > 0): N > mg. You feel heavier.</li>
-          <li>Elevator accelerating downward (a < 0): N < mg. You feel lighter.</li>
+          <li>Elevator accelerating downward (a &lt; 0): N &lt; mg. You feel lighter.</li>
           <li>Elevator in free fall (a = -g): N = m(g - g) = 0. You feel weightless.</li>
           <li>Elevator accelerating downward faster than g (impossible in a normal elevator, but conceptually): N would be negative, meaning the floor would have to pull you down. In reality, you would float away from the floor.</li>
         </ul>
@@ -589,9 +589,9 @@
               <input type="range" id="velSlider" min="30" max="200" value="100">
             </div>
             <div style="display:flex;gap:8px;margin-left:auto;">
-              <button class="sim-btn active" id="orbPlayBtn">Play</button>
-              <button class="sim-btn" id="orbPauseBtn">Pause</button>
-              <button class="sim-btn" id="orbResetBtn">Reset</button>
+              <button type="button" class="sim-btn active" id="orbPlayBtn">Play</button>
+              <button type="button" class="sim-btn" id="orbPauseBtn">Pause</button>
+              <button type="button" class="sim-btn" id="orbResetBtn">Reset</button>
             </div>
           </div>
 
