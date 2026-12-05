@@ -27,7 +27,7 @@
         <input type="text" placeholder="Search lectures...">
         <div class="search-results"></div>
       </div>
-      <button class="nav-toggle"><span></span><span></span><span></span></button>
+      <button type="button" class="nav-toggle"><span></span><span></span><span></span></button>
     </div>
   </nav>
 
@@ -151,16 +151,16 @@
 
           <h3>The Light Clock Thought Experiment</h3>
           <p>Einstein's reasoning can be understood through a thought experiment involving a light clock: a device consisting of two mirrors facing each other, with a pulse of light bouncing back and forth between them. One "tick" occurs each time the light pulse makes a round trip.</p>
-          <p>When the clock is at rest, the light travels straight up and down between the mirrors, covering a distance of 2L (where L is the mirror separation) in one tick. The time for one tick is &Delta;t&sub0; = 2L/c.</p>
+          <p>When the clock is at rest, the light travels straight up and down between the mirrors, covering a distance of 2L (where L is the mirror separation) in one tick. The time for one tick is &Delta;t₀ = 2L/c.</p>
           <p>Now imagine the same clock moving horizontally at speed v. From your perspective as a stationary observer, the light pulse must travel a diagonal path: up and forward to reach the top mirror (which has moved), then down and forward to reach the bottom mirror (which has moved further). The diagonal path is longer than the vertical path. But the light must still travel at c (by the second postulate). If the path is longer and the speed is the same, the time for one tick must be greater. The moving clock ticks more slowly.</p>
           <p>Working out the geometry (a straightforward application of the Pythagorean theorem) yields the time dilation formula:</p>
 
           <div class="formula">
             <span class="formula-name">Time Dilation</span>
-            &Delta;t = &gamma;&Delta;t&sub0; = &Delta;t&sub0; / &radic;(1 &minus; v&sup2;/c&sup2;)
+            &Delta;t = &gamma;&Delta;t₀ = &Delta;t₀ / &radic;(1 &minus; v&sup2;/c&sup2;)
           </div>
 
-          <p>Here, &Delta;t&sub0; is the proper time (the time measured by an observer at rest relative to the clock), &Delta;t is the dilated time (the time measured by an observer for whom the clock is moving), v is the relative velocity, and &gamma; (gamma) is the Lorentz factor:</p>
+          <p>Here, &Delta;t₀ is the proper time (the time measured by an observer at rest relative to the clock), &Delta;t is the dilated time (the time measured by an observer for whom the clock is moving), v is the relative velocity, and &gamma; (gamma) is the Lorentz factor:</p>
           <p>&gamma; = 1 / &radic;(1 &minus; v&sup2;/c&sup2;)</p>
           <p>At everyday speeds (v much less than c), &gamma; is essentially 1 and there is no noticeable time dilation. At v = 0.1c (10% of light speed), &gamma; &approx; 1.005, a difference of only 0.5%. At v = 0.5c, &gamma; &approx; 1.15. At v = 0.87c, &gamma; = 2: the moving clock ticks at half the rate of the stationary one. At v = 0.99c, &gamma; &approx; 7.1: one second on the moving clock corresponds to 7.1 seconds on the stationary one. As v approaches c, &gamma; approaches infinity: time essentially stops for an object moving at the speed of light. No massive object can reach the speed of light because doing so would require infinite energy.</p>
 
@@ -171,7 +171,7 @@
               <div class="solution-label">Solution</div>
               <p>According to Earth observers: t = d/v = 10 light-years / 0.8c = 12.5 years</p>
               <p>The Lorentz factor: &gamma; = 1/&radic;(1 &minus; 0.64) = 1/&radic;(0.36) = 1/0.6 = 1.667</p>
-              <p>According to the astronauts (proper time): t&sub0; = t/&gamma; = 12.5/1.667 = 7.5 years</p>
+              <p>According to the astronauts (proper time): t₀ = t/&gamma; = 12.5/1.667 = 7.5 years</p>
               <p>The astronauts experience only 7.5 years of elapsed time, while 12.5 years pass on Earth. When they return (assuming the same speed), they will have aged 15 years while 25 years have passed on Earth. This is not science fiction; it is a quantitative prediction confirmed by every experiment that has tested it.</p>
             </div>
           </div>
@@ -187,10 +187,10 @@
 
           <div class="formula">
             <span class="formula-name">Length Contraction</span>
-            L = L&sub0; / &gamma; = L&sub0; &radic;(1 &minus; v&sup2;/c&sup2;)
+            L = L₀ / &gamma; = L₀ &radic;(1 &minus; v&sup2;/c&sup2;)
           </div>
 
-          <p>Here, L&sub0; is the proper length (the length measured by an observer at rest relative to the object) and L is the contracted length measured by an observer for whom the object is moving. The contraction occurs only along the direction of motion; dimensions perpendicular to the motion are unchanged.</p>
+          <p>Here, L₀ is the proper length (the length measured by an observer at rest relative to the object) and L is the contracted length measured by an observer for whom the object is moving. The contraction occurs only along the direction of motion; dimensions perpendicular to the motion are unchanged.</p>
           <p>At v = 0.87c (&gamma; = 2), a meter stick would be measured as only 50 cm long. At v = 0.99c (&gamma; &approx; 7.1), it would shrink to about 14 cm. This contraction is real in the sense that it is what physical measurements would yield, but the moving observer does not "feel" compressed. From the meter stick's own reference frame, it is at rest and has its full proper length; it is the rest of the universe that appears contracted.</p>
           <p>Length contraction and time dilation are two sides of the same coin. The muon example illustrates this beautifully: we say the muon survives because its clock runs slowly (time dilation). The muon would say it survives because the distance to Earth's surface is shorter (length contraction). Both are correct. Relativity does not privilege one observer's account over another's.</p>
         </section>
@@ -205,7 +205,7 @@
             E = mc&sup2;
           </div>
 
-          <p>This equation says that a mass m at rest contains an energy equal to mc&sup2;. The factor c&sup2; is enormous (approximately 9 &times; 10&sup1;&sup6; m&sup2;/s&sup2;), which means that even a tiny amount of mass corresponds to a staggering amount of energy. One kilogram of matter, if entirely converted to energy, would release about 9 &times; 10&sup1;&sup6; joules, roughly equivalent to the energy released by 21.5 megatons of TNT. This is not a hypothetical calculation; it is realized in nuclear reactions.</p>
+          <p>This equation says that a mass m at rest contains an energy equal to mc&sup2;. The factor c&sup2; is enormous (approximately 9 &times; 10&sup1;⁶ m&sup2;/s&sup2;), which means that even a tiny amount of mass corresponds to a staggering amount of energy. One kilogram of matter, if entirely converted to energy, would release about 9 &times; 10&sup1;⁶ joules, roughly equivalent to the energy released by 21.5 megatons of TNT. This is not a hypothetical calculation; it is realized in nuclear reactions.</p>
 
           <h3>Mass IS Energy</h3>
           <p>The profound implication of E = mc&sup2; is that mass is a form of energy. When you heat a pot of water, its mass increases (by an immeasurably tiny amount) because you have added energy. When a nuclear reaction releases energy, the products have measurably less mass than the reactants. The "missing" mass has been converted to kinetic energy, radiation, and other forms. Mass is not an immutable property of matter; it is a concentrated form of energy.</p>
@@ -222,7 +222,7 @@
               <p>Mass defect: &Delta;m = 4.02912 &minus; 4.00260 = 0.02652 u</p>
               <p>Converting to energy using 1 u = 931.5 MeV/c&sup2;:</p>
               <p>E = &Delta;m &times; 931.5 MeV = 0.02652 &times; 931.5 = 24.7 MeV</p>
-              <p>Each fusion event releases about 24.7 MeV of energy. This seems small, but the Sun performs this reaction approximately 3.8 &times; 10&sup3;&sup8; times every second, producing a luminosity of 3.8 &times; 10&sup2;&sup6; watts. The mass converted to energy each second, about 4 million tonnes, is a negligible fraction of the Sun's total mass of 2 &times; 10&sup3;&sup0; kg, which is why the Sun has been shining steadily for 4.6 billion years and will continue for another 5 billion.</p>
+              <p>Each fusion event releases about 24.7 MeV of energy. This seems small, but the Sun performs this reaction approximately 3.8 &times; 10&sup3;⁸ times every second, producing a luminosity of 3.8 &times; 10&sup2;⁶ watts. The mass converted to energy each second, about 4 million tonnes, is a negligible fraction of the Sun's total mass of 2 &times; 10&sup3;⁰ kg, which is why the Sun has been shining steadily for 4.6 billion years and will continue for another 5 billion.</p>
             </div>
           </div>
         </section>
@@ -240,7 +240,7 @@
             E = nhf &nbsp; (n = 0, 1, 2, 3, ...)
           </div>
 
-          <p>Here, n is a positive integer, f is the frequency of the oscillator, and h is a new fundamental constant, now called Planck's constant: h = 6.626 &times; 10&sup3;&sup4; J&middot;s. The key idea is that energy comes in discrete packets, or quanta, of size hf. An oscillator can have energy 0, hf, 2hf, 3hf, and so on, but nothing in between.</p>
+          <p>Here, n is a positive integer, f is the frequency of the oscillator, and h is a new fundamental constant, now called Planck's constant: h = 6.626 &times; 10&sup3;⁴ J&middot;s. The key idea is that energy comes in discrete packets, or quanta, of size hf. An oscillator can have energy 0, hf, 2hf, 3hf, and so on, but nothing in between.</p>
           <p>This quantization solves the ultraviolet catastrophe because high-frequency oscillators (those responsible for ultraviolet radiation) require large energy quanta (hf is large). At any finite temperature, the probability of an oscillator having enough energy to be activated at high frequency becomes vanishingly small. The contribution of high-frequency modes is suppressed, and the total energy remains finite.</p>
           <p>Planck himself was uneasy with his hypothesis, viewing it as a mathematical trick rather than a physical reality. He called it "an act of desperation," confessing that he had introduced quantization solely because it gave the right answer, not because he understood why nature should behave this way. It took Einstein, five years later, to recognize that quantization was not just a feature of oscillators but a property of light itself. Planck's reluctant hypothesis turned out to be the first crack in the edifice of classical physics, a crack that would eventually bring the entire structure down and give rise to quantum mechanics.</p>
 
@@ -313,7 +313,7 @@
             &lambda; = h / p = h / (mv)
           </div>
 
-          <p>This is a remarkable equation. It says that everything, electrons, protons, baseballs, people, has a wavelength. But because Planck's constant h is so extraordinarily small (6.626 &times; 10&sup3;&sup4; J&middot;s), the wavelength of any macroscopic object is fantastically tiny, far too small to ever detect. A 0.15 kg baseball moving at 40 m/s has a de Broglie wavelength of about 10&sup3;&sup4; m, smaller than the smallest known particle by a factor of 10&sup1;&sup5;. Wave behavior at macroscopic scales is completely undetectable.</p>
+          <p>This is a remarkable equation. It says that everything, electrons, protons, baseballs, people, has a wavelength. But because Planck's constant h is so extraordinarily small (6.626 &times; 10&sup3;⁴ J&middot;s), the wavelength of any macroscopic object is fantastically tiny, far too small to ever detect. A 0.15 kg baseball moving at 40 m/s has a de Broglie wavelength of about 10&sup3;⁴ m, smaller than the smallest known particle by a factor of 10&sup1;⁵. Wave behavior at macroscopic scales is completely undetectable.</p>
           <p>But for electrons and other subatomic particles, the story is entirely different. An electron accelerated through a potential difference of 100 V has a de Broglie wavelength of about 0.12 nm, comparable to the spacing between atoms in a crystal. At this scale, wave effects are not just detectable; they dominate the behavior of the particle.</p>
 
           <div class="example">
@@ -321,10 +321,10 @@
             <p>Calculate the de Broglie wavelength of an electron accelerated through a potential difference of 54 V (the conditions of the Davisson-Germer experiment).</p>
             <div class="solution">
               <div class="solution-label">Solution</div>
-              <p>The kinetic energy gained: KE = eV = (1.6 &times; 10&sup1;&sup9; C)(54 V) = 8.64 &times; 10&sup1;&sup8; J</p>
-              <p>The momentum: p = &radic;(2mKE) = &radic;(2 &times; 9.11 &times; 10&sup3;&sup1; &times; 8.64 &times; 10&sup1;&sup8;)</p>
-              <p>p = &radic;(1.574 &times; 10&sup4;&sup8;) = 3.97 &times; 10&sup2;&sup4; kg&middot;m/s</p>
-              <p>&lambda; = h/p = (6.626 &times; 10&sup3;&sup4;) / (3.97 &times; 10&sup2;&sup4;) = 1.67 &times; 10&sup1;&sup0; m = 0.167 nm</p>
+              <p>The kinetic energy gained: KE = eV = (1.6 &times; 10&sup1;⁹ C)(54 V) = 8.64 &times; 10&sup1;⁸ J</p>
+              <p>The momentum: p = &radic;(2mKE) = &radic;(2 &times; 9.11 &times; 10&sup3;&sup1; &times; 8.64 &times; 10&sup1;⁸)</p>
+              <p>p = &radic;(1.574 &times; 10⁴⁸) = 3.97 &times; 10&sup2;⁴ kg&middot;m/s</p>
+              <p>&lambda; = h/p = (6.626 &times; 10&sup3;⁴) / (3.97 &times; 10&sup2;⁴) = 1.67 &times; 10&sup1;⁰ m = 0.167 nm</p>
               <p>This wavelength is comparable to the atomic spacing in nickel (0.215 nm), which is why Davisson and Germer observed clear diffraction peaks. The electrons were diffracting off the crystal lattice exactly as X-rays of similar wavelength would, confirming the wave nature of matter.</p>
             </div>
           </div>
@@ -343,7 +343,7 @@
             &Delta;x &middot; &Delta;p &ge; &hbar;/2
           </div>
 
-          <p>Here, &Delta;x is the uncertainty in position, &Delta;p is the uncertainty in momentum, and &hbar; = h/2&pi; &approx; 1.055 &times; 10&sup3;&sup4; J&middot;s is the reduced Planck constant. The more precisely you know a particle's position, the less precisely you can know its momentum, and vice versa. This is not a limitation of measurement technology; it is a fundamental property of nature.</p>
+          <p>Here, &Delta;x is the uncertainty in position, &Delta;p is the uncertainty in momentum, and &hbar; = h/2&pi; &approx; 1.055 &times; 10&sup3;⁴ J&middot;s is the reduced Planck constant. The more precisely you know a particle's position, the less precisely you can know its momentum, and vice versa. This is not a limitation of measurement technology; it is a fundamental property of nature.</p>
 
           <h3>Not a Measurement Problem</h3>
           <p>It is crucial to understand that the uncertainty principle is not about the clumsiness of our instruments disturbing the particle. It is about the nature of reality itself at the quantum scale. A particle does not have a simultaneously precise position and momentum. These properties are not merely unknown; they are undefined to a precision beyond the Heisenberg limit. The universe simply does not contain the information that would specify both precisely.</p>
@@ -386,7 +386,7 @@
           <p>The nucleus of an atom, a tiny dense core containing protons and neutrons, is held together by the strong nuclear force, one of the four fundamental forces of nature. Nuclear physics studies the structure, properties, and transformations of atomic nuclei, and its applications range from energy production to medical imaging to our understanding of stellar evolution.</p>
 
           <h3>The Strong Nuclear Force</h3>
-          <p>Protons in a nucleus are all positively charged, so they repel each other through the electromagnetic force with tremendous intensity at nuclear distances. Yet nuclei are stable. Something must overcome this repulsion. That something is the strong nuclear force: an attractive force between nucleons (protons and neutrons) that is roughly 100 times stronger than the electromagnetic force at nuclear distances (about 10&sup1;&sup5; m). However, the strong force is extremely short-ranged: it drops to essentially zero beyond about 3 &times; 10&sup1;&sup5; m. This short range explains why large nuclei become unstable: protons on opposite sides of a large nucleus are too far apart to feel the strong force but still repel each other electromagnetically.</p>
+          <p>Protons in a nucleus are all positively charged, so they repel each other through the electromagnetic force with tremendous intensity at nuclear distances. Yet nuclei are stable. Something must overcome this repulsion. That something is the strong nuclear force: an attractive force between nucleons (protons and neutrons) that is roughly 100 times stronger than the electromagnetic force at nuclear distances (about 10&sup1;⁵ m). However, the strong force is extremely short-ranged: it drops to essentially zero beyond about 3 &times; 10&sup1;⁵ m. This short range explains why large nuclei become unstable: protons on opposite sides of a large nucleus are too far apart to feel the strong force but still repel each other electromagnetically.</p>
 
           <h3>Binding Energy</h3>
           <p>The mass of a nucleus is always less than the sum of the masses of its individual protons and neutrons. This mass difference, called the mass defect, corresponds (via E = mc&sup2;) to the binding energy: the energy that would be needed to completely disassemble the nucleus into separate nucleons. The binding energy per nucleon varies across the periodic table and reaches a maximum at iron-56. This is why iron is the most stable nucleus. Elements lighter than iron can release energy by fusing together (fusion), and elements heavier than iron can release energy by splitting apart (fission). Both processes move toward higher binding energy per nucleon.</p>
@@ -480,7 +480,7 @@
             <ul>
               <li>Classical physics failed at three critical frontiers: the ultraviolet catastrophe (blackbody radiation), the photoelectric effect, and discrete atomic spectra. These crises demanded fundamentally new theories.</li>
               <li>Special relativity, built on two postulates (the laws of physics are the same in all inertial frames, and the speed of light is invariant), implies time dilation, length contraction, and the relativity of simultaneity.</li>
-              <li>Time dilation (&Delta;t = &gamma;&Delta;t&sub0;) means moving clocks run slowly. Length contraction (L = L&sub0;/&gamma;) means moving objects are shortened along their direction of motion. Both effects are real and experimentally confirmed.</li>
+              <li>Time dilation (&Delta;t = &gamma;&Delta;t₀) means moving clocks run slowly. Length contraction (L = L₀/&gamma;) means moving objects are shortened along their direction of motion. Both effects are real and experimentally confirmed.</li>
               <li>E = mc&sup2; reveals that mass is a concentrated form of energy. Nuclear reactions (fission and fusion) release energy by converting a small fraction of nuclear mass into kinetic energy and radiation.</li>
               <li>Planck resolved the ultraviolet catastrophe by proposing that energy is quantized (E = nhf). Einstein extended this idea to light itself, explaining the photoelectric effect with photons of energy E = hf.</li>
               <li>Bohr's model of the atom introduced quantized energy levels and explained the discrete spectral lines of hydrogen. Transitions between levels produce or absorb photons of specific frequencies.</li>

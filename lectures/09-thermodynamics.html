@@ -45,7 +45,7 @@
         <input type="text" placeholder="Search lectures...">
         <div class="search-results"></div>
       </div>
-      <button class="nav-toggle"><span></span><span></span><span></span></button>
+      <button type="button" class="nav-toggle"><span></span><span></span><span></span></button>
     </div>
   </nav>
 
@@ -280,7 +280,7 @@
             W = P&Delta;V
           </div>
 
-          <p>Here, P is the constant pressure and &Delta;V is the change in volume. If the gas expands (&Delta;V > 0), the work is positive, meaning the gas does work on its surroundings. If the gas compresses (&Delta;V < 0), the work is negative, meaning the surroundings do work on the gas.</p>
+          <p>Here, P is the constant pressure and &Delta;V is the change in volume. If the gas expands (&Delta;V > 0), the work is positive, meaning the gas does work on its surroundings. If the gas compresses (&Delta;V &lt; 0), the work is negative, meaning the surroundings do work on the gas.</p>
 
           <h3>Work as Area Under the P-V Curve</h3>
           <p>In general, the pressure may change as the volume changes. In such cases, the work done by the gas is the area under the curve on a pressure-volume (P-V) diagram. This is one of the most important graphical tools in thermodynamics. The shape of the curve, determined by the type of process, dictates how much work is done.</p>
@@ -478,8 +478,8 @@
                 <label>Particles: <span id="numVal">50</span></label>
                 <input type="range" id="numSlider" min="10" max="100" value="50" step="1">
               </div>
-              <button class="sim-btn active" id="gasPlayBtn">Pause</button>
-              <button class="sim-btn" id="gasResetBtn">Reset</button>
+              <button type="button" class="sim-btn active" id="gasPlayBtn">Pause</button>
+              <button type="button" class="sim-btn" id="gasResetBtn">Reset</button>
             </div>
             <div class="sim-data">
               <div class="sim-datum">

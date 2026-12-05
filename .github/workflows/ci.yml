@@ -1,0 +1,77 @@
+# CI on our self-hosted Contabo runners ([self-hosted, contabo*]); no GitHub-hosted minutes.
+# Every push (any branch) runs the full checks; same-repo PRs show that push run. pull_request runs only for forks.
+# Public repo: fork PRs run with a read-only token and no secrets. Production deploy (Vercel) is the deploy job below, behind ci-gate.
+name: ci
+on:
+  push:
+    branches: ["**"]
+  pull_request:
+  workflow_dispatch:
+
+permissions: {}
+
+concurrency:
+  group: ci-${{ github.event.pull_request.number || github.ref }}-${{ github.event_name == 'workflow_dispatch' && 'dispatch' || 'ci' }}
+  cancel-in-progress: ${{ github.ref != 'refs/heads/main' }}
+
+jobs:
+  static:
+    if: github.event_name != 'pull_request' || github.event.pull_request.head.repo.full_name != github.repository
+    uses: AbdulkareemKR/ci-workflows/.github/workflows/static.yml@91b46a3bc53190f5bfb0de41d79b41357fd4606a # v1
+    permissions:
+      contents: read
+    with:
+      html-validate-blocking: true
+
+  security:
+    if: github.event_name != 'pull_request' || github.event.pull_request.head.repo.full_name != github.repository
+    uses: AbdulkareemKR/ci-workflows/.github/workflows/security.yml@91b46a3bc53190f5bfb0de41d79b41357fd4606a # v1
+    permissions:
+      contents: read
+    with:
+      base-sha: ${{ github.event.pull_request.base.sha || github.event.before }}
+
+  ci-gate:
+    # The one required check. The deploy job and the server-side gate look for this exact name.
+    if: always() && (github.event_name != 'pull_request' || github.event.pull_request.head.repo.full_name != github.repository)
+    needs: [static, security]
+    runs-on: [self-hosted, contabo]
+    timeout-minutes: 2
+    permissions: {}
+    steps:
+      - name: All checks passed
+        env:
+          NEEDS: ${{ toJSON(needs) }}
+        run: |
+          echo "$NEEDS" | jq -r 'to_entries[] | "\(.key): \(.value.result)"'
+          echo "$NEEDS" | jq -e 'to_entries | all(.value.result == "success")' >/dev/null
+
+  deploy:
+    # Production deploy to Vercel: only pushes to main, only after a green ci-gate, on our contabo-deploy runner
+    # (never on PRs, never on GitHub-hosted runners). Replaces the disabled deploy.yml.
+    needs: [ci-gate]
+    if: needs.ci-gate.result == 'success' && github.ref == 'refs/heads/main' && github.event_name == 'push'
+    runs-on: [self-hosted, contabo-deploy]
+    timeout-minutes: 15
+    concurrency:
+      group: deploy-vercel
+      cancel-in-progress: false
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: "22"
+      - name: Build and deploy to Vercel production
+        env:
+          VERCEL_TOKEN: ${{ secrets.VERCEL_TOKEN }}
+          VERCEL_ORG_ID: ${{ secrets.VERCEL_ORG_ID }}
+          VERCEL_PROJECT_ID: ${{ secrets.VERCEL_PROJECT_ID }}
+        run: |
+          v="npx --yes vercel@68.6.0"
+          $v pull --yes --environment=production --token="$VERCEL_TOKEN"
+          $v build --prod --token="$VERCEL_TOKEN"
+          $v deploy --prebuilt --prod --token="$VERCEL_TOKEN"

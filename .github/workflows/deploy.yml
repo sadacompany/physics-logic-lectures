@@ -1,3 +1,5 @@
+# DISABLED 2026-12-05 (gh workflow disable): Vercel deploy on GitHub-hosted runners, with the token on pull_request runs.
+# Production deploy is to be recreated behind ci-gate (Contabo runners). Kept for history.
 name: Deploy to Vercel
 
 on:

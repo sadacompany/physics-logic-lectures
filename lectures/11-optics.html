@@ -27,7 +27,7 @@
         <input type="text" placeholder="Search lectures...">
         <div class="search-results"></div>
       </div>
-      <button class="nav-toggle"><span></span><span></span><span></span></button>
+      <button type="button" class="nav-toggle"><span></span><span></span><span></span></button>
     </div>
   </nav>
 
@@ -121,7 +121,7 @@
 
           <div class="formula">
             <span class="formula-name">Speed of Light in Vacuum</span>
-            c = 3.00 &times; 10&sup8; m/s
+            c = 3.00 &times; 10⁸ m/s
           </div>
 
           <p>The electromagnetic spectrum encompasses an enormous range of wavelengths, from radio waves (meters to kilometers) through microwaves, infrared, the narrow band of visible light (approximately 400 to 700 nanometers), ultraviolet, X-rays, and gamma rays (down to fractions of a picometer). All of these are fundamentally the same phenomenon: electromagnetic waves differing only in wavelength and frequency. What we call "light" is simply the tiny sliver of this spectrum to which our eyes happen to be sensitive.</p>
@@ -191,24 +191,24 @@
 
           <div class="formula">
             <span class="formula-name">Snell's Law</span>
-            n&sub1; sin&theta;&sub1; = n&sub2; sin&theta;&sub2;
+            n₁ sin&theta;₁ = n₂ sin&theta;₂
           </div>
 
-          <p>Here, n&sub1; and n&sub2; are the indices of refraction of the two media, and &theta;&sub1; and &theta;&sub2; are the angles of incidence and refraction, both measured from the normal. This elegant equation encodes everything about how light bends at a boundary.</p>
+          <p>Here, n₁ and n₂ are the indices of refraction of the two media, and &theta;₁ and &theta;₂ are the angles of incidence and refraction, both measured from the normal. This elegant equation encodes everything about how light bends at a boundary.</p>
 
           <h3>Reading Snell's Law</h3>
-          <p>Consider what the equation tells us. If n&sub2; &gt; n&sub1; (entering a denser medium), then sin&theta;&sub2; must be less than sin&theta;&sub1;, which means &theta;&sub2; &lt; &theta;&sub1;: the refracted ray bends toward the normal. If n&sub2; &lt; n&sub1; (entering a less dense medium), then &theta;&sub2; &gt; &theta;&sub1;: the ray bends away from the normal. If the light hits the boundary head-on (&theta;&sub1; = 0), then &theta;&sub2; = 0: the light passes straight through without bending. All of this is consistent with what we described qualitatively in the previous section, but now we can calculate exact angles.</p>
+          <p>Consider what the equation tells us. If n₂ &gt; n₁ (entering a denser medium), then sin&theta;₂ must be less than sin&theta;₁, which means &theta;₂ &lt; &theta;₁: the refracted ray bends toward the normal. If n₂ &lt; n₁ (entering a less dense medium), then &theta;₂ &gt; &theta;₁: the ray bends away from the normal. If the light hits the boundary head-on (&theta;₁ = 0), then &theta;₂ = 0: the light passes straight through without bending. All of this is consistent with what we described qualitatively in the previous section, but now we can calculate exact angles.</p>
 
           <div class="example">
             <div class="example-label">Worked Example</div>
             <p>A ray of light in air (n = 1.00) strikes the surface of a glass block (n = 1.50) at an angle of incidence of 30&deg;. What is the angle of refraction?</p>
             <div class="solution">
               <div class="solution-label">Solution</div>
-              <p>Using Snell's law: n&sub1; sin&theta;&sub1; = n&sub2; sin&theta;&sub2;</p>
-              <p>(1.00)(sin 30&deg;) = (1.50)(sin&theta;&sub2;)</p>
-              <p>(1.00)(0.500) = (1.50)(sin&theta;&sub2;)</p>
-              <p>sin&theta;&sub2; = 0.500 / 1.50 = 0.333</p>
-              <p>&theta;&sub2; = sin&sup1;(0.333) = 19.5&deg;</p>
+              <p>Using Snell's law: n₁ sin&theta;₁ = n₂ sin&theta;₂</p>
+              <p>(1.00)(sin 30&deg;) = (1.50)(sin&theta;₂)</p>
+              <p>(1.00)(0.500) = (1.50)(sin&theta;₂)</p>
+              <p>sin&theta;₂ = 0.500 / 1.50 = 0.333</p>
+              <p>&theta;₂ = sin&sup1;(0.333) = 19.5&deg;</p>
               <p>The light bends toward the normal, from 30&deg; to 19.5&deg;, consistent with entering a denser medium. The light has slowed down inside the glass, and the wavefront has pivoted accordingly.</p>
             </div>
           </div>
@@ -221,11 +221,11 @@
             <p>Light travels from water (n = 1.33) into diamond (n = 2.42). If the angle of incidence is 20&deg;, what is the angle of refraction?</p>
             <div class="solution">
               <div class="solution-label">Solution</div>
-              <p>Applying Snell's law: n&sub1; sin&theta;&sub1; = n&sub2; sin&theta;&sub2;</p>
-              <p>(1.33)(sin 20&deg;) = (2.42)(sin&theta;&sub2;)</p>
-              <p>(1.33)(0.342) = (2.42)(sin&theta;&sub2;)</p>
-              <p>sin&theta;&sub2; = 0.455 / 2.42 = 0.188</p>
-              <p>&theta;&sub2; = sin&sup1;(0.188) = 10.8&deg;</p>
+              <p>Applying Snell's law: n₁ sin&theta;₁ = n₂ sin&theta;₂</p>
+              <p>(1.33)(sin 20&deg;) = (2.42)(sin&theta;₂)</p>
+              <p>(1.33)(0.342) = (2.42)(sin&theta;₂)</p>
+              <p>sin&theta;₂ = 0.455 / 2.42 = 0.188</p>
+              <p>&theta;₂ = sin&sup1;(0.188) = 10.8&deg;</p>
               <p>The light bends significantly toward the normal because diamond has a much higher index of refraction than water. This dramatic bending is part of what makes diamonds so visually striking when immersed in different media.</p>
             </div>
           </div>
@@ -234,12 +234,12 @@
         <!-- Total Internal Reflection -->
         <section class="lecture-section" id="total-internal-reflection">
           <h2>Total Internal Reflection</h2>
-          <p>Something remarkable happens when light travels from a denser medium to a less dense one (for example, from glass to air). As the angle of incidence increases, the refracted ray bends further and further away from the normal. At a certain critical angle, the refracted ray bends so far that it travels exactly along the boundary surface (&theta;&sub2; = 90&deg;). Beyond this critical angle, no refracted ray exists at all: the light is completely reflected back into the denser medium. This is total internal reflection.</p>
+          <p>Something remarkable happens when light travels from a denser medium to a less dense one (for example, from glass to air). As the angle of incidence increases, the refracted ray bends further and further away from the normal. At a certain critical angle, the refracted ray bends so far that it travels exactly along the boundary surface (&theta;₂ = 90&deg;). Beyond this critical angle, no refracted ray exists at all: the light is completely reflected back into the denser medium. This is total internal reflection.</p>
 
           <h3>The Critical Angle</h3>
-          <p>Setting &theta;&sub2; = 90&deg; in Snell's law gives us the critical angle:</p>
-          <p>n&sub1; sin&theta;<sub>c</sub> = n&sub2; sin 90&deg; = n&sub2;</p>
-          <p>sin&theta;<sub>c</sub> = n&sub2; / n&sub1;</p>
+          <p>Setting &theta;₂ = 90&deg; in Snell's law gives us the critical angle:</p>
+          <p>n₁ sin&theta;<sub>c</sub> = n₂ sin 90&deg; = n₂</p>
+          <p>sin&theta;<sub>c</sub> = n₂ / n₁</p>
           <p>For glass (n = 1.50) to air (n = 1.00), the critical angle is &theta;<sub>c</sub> = sin&sup1;(1.00/1.50) = sin&sup1;(0.667) = 41.8&deg;. Any ray hitting the glass-air boundary at an angle greater than 41.8&deg; from the normal will be totally internally reflected. Not a single photon escapes.</p>
 
           <h3>Applications of Total Internal Reflection</h3>
@@ -385,8 +385,8 @@
             <div class="solution">
               <div class="solution-label">Solution</div>
               <p>For small angles, the fringe spacing is: &Delta;y = &lambda;L / d</p>
-              <p>&Delta;y = (550 &times; 10&sup9; m)(2.0 m) / (0.25 &times; 10&sup3; m)</p>
-              <p>&Delta;y = (1.1 &times; 10&sup6;) / (2.5 &times; 10&sup4;) = 4.4 &times; 10&sup3; m = 4.4 mm</p>
+              <p>&Delta;y = (550 &times; 10⁹ m)(2.0 m) / (0.25 &times; 10&sup3; m)</p>
+              <p>&Delta;y = (1.1 &times; 10⁶) / (2.5 &times; 10⁴) = 4.4 &times; 10&sup3; m = 4.4 mm</p>
               <p>The bright fringes are spaced 4.4 mm apart on the screen. This is easily visible to the naked eye, which is remarkable given that we are detecting a wave phenomenon at a wavelength of just 550 billionths of a meter. The amplification from the tiny wavelength to a visible pattern comes from the geometry of the experiment: the screen is far away relative to the slit separation.</p>
             </div>
           </div>
@@ -427,7 +427,7 @@
 
           <h3>The Photoelectric Effect</h3>
           <p>In 1905, Albert Einstein analyzed the photoelectric effect: when light shines on a metal surface, electrons are ejected. Classical wave theory predicted that any frequency of light should be able to eject electrons, given enough intensity and time. But experiments showed something entirely different: below a certain threshold frequency, no electrons are ejected regardless of how intense the light is. Above the threshold, electrons are ejected immediately, even at very low intensities. Increasing the intensity increases the number of ejected electrons but not their energy. Increasing the frequency increases the energy of each ejected electron.</p>
-          <p>Einstein's explanation was revolutionary: light is quantized. It comes in discrete packets of energy called photons, each carrying energy E = hf, where h is Planck's constant (6.626 &times; 10&sup3;&sup4; J&middot;s) and f is the frequency. A single photon with sufficient energy (frequency above the threshold) can eject an electron. A million photons below the threshold frequency cannot, because no single photon carries enough energy. This explanation, which earned Einstein the Nobel Prize in 1921, treated light as particles.</p>
+          <p>Einstein's explanation was revolutionary: light is quantized. It comes in discrete packets of energy called photons, each carrying energy E = hf, where h is Planck's constant (6.626 &times; 10&sup3;⁴ J&middot;s) and f is the frequency. A single photon with sufficient energy (frequency above the threshold) can eject an electron. A million photons below the threshold frequency cannot, because no single photon carries enough energy. This explanation, which earned Einstein the Nobel Prize in 1921, treated light as particles.</p>
 
           <div class="formula">
             <span class="formula-name">Photon Energy</span>
@@ -479,7 +479,7 @@
               <li>Light is an electromagnetic wave that can also behave as a particle (photon). The debate between Newton's corpuscular theory and Huygens' wave theory was ultimately resolved by wave-particle duality.</li>
               <li>The index of refraction n = c/v quantifies how much slower light travels in a medium compared to vacuum. It determines how much light bends at boundaries.</li>
               <li>The law of reflection (&theta;<sub>i</sub> = &theta;<sub>r</sub>) holds universally. The difference between regular and diffuse reflection is the geometry of the surface, not the law of physics.</li>
-              <li>Snell's law (n&sub1; sin&theta;&sub1; = n&sub2; sin&theta;&sub2;) governs refraction. Light bends toward the normal when entering a denser medium and away from the normal when entering a less dense medium.</li>
+              <li>Snell's law (n₁ sin&theta;₁ = n₂ sin&theta;₂) governs refraction. Light bends toward the normal when entering a denser medium and away from the normal when entering a less dense medium.</li>
               <li>Total internal reflection occurs when light in a denser medium hits the boundary at an angle exceeding the critical angle. It is the basis of fiber optics and the brilliance of diamonds.</li>
               <li>Converging lenses bring parallel rays to a real focal point and can form real or virtual images. Diverging lenses spread rays from a virtual focal point and always form virtual, upright, diminished images.</li>
               <li>The thin lens equation (1/f = 1/d<sub>o</sub> + 1/d<sub>i</sub>) and magnification (M = &minus;d<sub>i</sub>/d<sub>o</sub>) provide precise numerical predictions for image location, size, and orientation.</li>
