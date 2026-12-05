@@ -1,0 +1,11 @@
+# Workflows kept for history but disabled in GitHub (gh workflow disable, 5 Dec 2026). They never run,
+# so their findings are not actionable; every active workflow is still audited in full.
+rules:
+  unpinned-uses:
+    ignore: [deploy.yml]
+  excessive-permissions:
+    ignore: [deploy.yml]
+  artipacked:
+    ignore: [deploy.yml]
+  template-injection:
+    ignore: [deploy.yml]
